@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About | Okanagan Inspired Construction</title>
+<title data-company="meta.title_about">About | Okanagan Earthworks</title>
 
 <script src="https://cdn.tailwindcss.com"></script>
 
@@ -121,7 +121,7 @@ tailwind.config = {
     <div class="w-full px-6 lg:px-12 py-6 flex items-center justify-between">
 
         <a href="index.html" class="block">
-            <img id="logo-img" src="images/logo.png" class="h-12 lg:h-16 w-auto" alt="Okanagan Inspired Construction Logo">
+            <img id="logo-img" data-company-src="logo.src" data-company-alt="logo.alt" src="images/logo.png" class="h-12 lg:h-16 w-auto" alt="Okanagan Earthworks Logo">
         </a>
 
         <button id="menu-toggle" class="hamburger relative w-8 h-6 flex flex-col justify-between items-end z-50 group cursor-pointer">
@@ -153,18 +153,18 @@ tailwind.config = {
 
 <!-- HERO -->
 <section class="pt-32 pb-20 text-center px-6">
-    <h1 class="reveal font-serif text-5xl lg:text-7xl text-forest mb-6">
-        Built on Experience.<br>Defined by Craft.
+    <h1 data-company="about.page_headline" class="reveal font-serif text-5xl lg:text-7xl text-forest mb-6">
+        Built on Experience.<br>Defined by Precision.
     </h1>
-    <p class="reveal text-lg text-charcoal/70 max-w-2xl mx-auto" style="transition-delay:0.2s;">
-        A Kelowna-based team dedicated to building exceptional homes across the Okanagan.
+    <p data-company="about.page_subheadline" class="reveal text-lg text-charcoal/70 max-w-2xl mx-auto" style="transition-delay:0.2s;">
+        A Kelowna-based excavation team dedicated to preparing exceptional sites across the Okanagan.
     </p>
 </section>
 
 <!-- PHILOSOPHY -->
 <section class="py-20 px-6 max-w-3xl mx-auto text-center">
-    <p class="reveal text-xl leading-relaxed text-charcoal/80">
-        We believe great homes are built long before construction begins. Through thoughtful planning, strong relationships, and an uncompromising attention to detail, we deliver spaces designed to last for generations.
+    <p data-company="about.philosophy" class="reveal text-xl leading-relaxed text-charcoal/80">
+        We believe every great build starts with a properly prepared site. Through careful planning, modern equipment, and an uncompromising attention to detail, we deliver excavation work that sets projects up for success.
     </p>
 </section>
 
@@ -175,31 +175,33 @@ tailwind.config = {
         Our Team
     </h2>
 
-    <div class="space-y-16">
+    <div data-company-list="team" class="space-y-16">
 
         <!-- PERSON -->
-        <div class="reveal grid md:grid-cols-2 gap-10">
+        <div data-company-item class="reveal grid md:grid-cols-2 gap-10">
             <div>
-                <h3 class="font-serif text-2xl text-forest mb-2">Bruce Paige</h3>
-                <p class="text-sm text-charcoal/50 mb-6">Owner & Project Manager</p>
+                <img data-company-item-field-src="photo" data-company-item-field-alt="photo_alt" src="" alt="" class="team-photo hidden w-full max-w-xs mb-6 rounded-lg object-cover">
+                <h3 data-company-item-field="name" class="font-serif text-2xl text-forest mb-2">Bruce Paige</h3>
+                <p data-company-item-field="role" class="text-sm text-charcoal/50 mb-6">Owner & Lead Operator</p>
             </div>
-            <div class="space-y-5 text-charcoal/80 leading-relaxed">
+            <div data-company-item-field="bio" class="space-y-5 text-charcoal/80 leading-relaxed">
                 <p>
-                    Born and raised in Kelowna, Bruce brings over two and a half decades of hands-on experience across all aspects of residential construction. From framing and foundations to fine finishing, his work reflects a deep respect for craftsmanship and detail.
+                    Born and raised in Kelowna, Bruce brings over two decades of experience operating heavy equipment across residential, commercial, and agricultural projects.
                 </p>
                 <p>
-                    As owner and project manager, Bruce is involved in every stage of the build — ensuring each project is executed with precision, transparency, and care.
+                    As owner and lead operator, he oversees every job personally — ensuring each site is excavated safely, efficiently, and to spec.
                 </p>
             </div>
         </div>
 
         <!-- PERSON -->
-        <div class="reveal grid md:grid-cols-2 gap-10">
+        <div data-company-item class="reveal grid md:grid-cols-2 gap-10">
             <div>
-                <h3 class="font-serif text-2xl text-forest mb-2">Natalie Paige</h3>
-                <p class="text-sm text-charcoal/50 mb-6">Owner & Operations</p>
+                <img data-company-item-field-src="photo" data-company-item-field-alt="photo_alt" src="" alt="" class="team-photo hidden w-full max-w-xs mb-6 rounded-lg object-cover">
+                <h3 data-company-item-field="name" class="font-serif text-2xl text-forest mb-2">Natalie Paige</h3>
+                <p data-company-item-field="role" class="text-sm text-charcoal/50 mb-6">Owner & Operations</p>
             </div>
-            <div class="space-y-5 text-charcoal/80 leading-relaxed">
+            <div data-company-item-field="bio" class="space-y-5 text-charcoal/80 leading-relaxed">
                 <p>
                     Natalie oversees the operational side of the business, ensuring every project runs smoothly from planning through completion.
                 </p>
@@ -210,32 +212,36 @@ tailwind.config = {
         </div>
 
         <!-- PERSON -->
-        <div class="reveal grid md:grid-cols-2 gap-10">
+        <div data-company-item class="reveal grid md:grid-cols-2 gap-10">
             <div>
-                <h3 class="font-serif text-2xl text-forest mb-2">Matt Despins</h3>
-                <p class="text-sm text-charcoal/50 mb-6">Carpenter & Finish Specialist</p>
+                <img data-company-item-field-src="photo" data-company-item-field-alt="photo_alt" src="" alt="" class="team-photo hidden w-full max-w-xs mb-6 rounded-lg object-cover">
+                <h3 data-company-item-field="name" class="font-serif text-2xl text-forest mb-2">Matt Despins</h3>
+                <p data-company-item-field="role" class="text-sm text-charcoal/50 mb-6">Equipment Operator</p>
             </div>
-            <div class="space-y-5 text-charcoal/80 leading-relaxed">
+            <div data-company-item-field="bio" class="space-y-5 text-charcoal/80 leading-relaxed">
                 <p>
-                    A Kelowna local, Matt brings years of experience across renovations and new construction. His work spans concrete, painting, and finishing carpentry.
+                    A Kelowna local, Matt brings years of experience operating excavators, loaders, and grading equipment across the Okanagan.
                 </p>
                 <p>
-                    Known for his attention to detail, he approaches every project with care and precision.
+                    Known for his attention to detail, he approaches every dig with care and precision.
                 </p>
             </div>
         </div>
 
         <!-- PERSON -->
-        <div class="reveal grid md:grid-cols-2 gap-10">
+        <div data-company-item class="reveal grid md:grid-cols-2 gap-10">
             <div>
-                <h3 class="font-serif text-2xl text-forest mb-2">Travis Taylor</h3>
-                <p class="text-sm text-charcoal/50 mb-6">Lead Carpenter & Framing Specialist</p>
+                <img data-company-item-field-src="photo" data-company-item-field-alt="photo_alt" src="" alt="" class="team-photo hidden w-full max-w-xs mb-6 rounded-lg object-cover">
+                <h3 data-company-item-field="name" class="font-serif text-2xl text-forest mb-2">Travis Taylor</h3>
+                <p data-company-item-field="role" class="text-sm text-charcoal/50 mb-6">Site Foreman</p>
             </div>
-            <div class="space-y-5 text-charcoal/80 leading-relaxed">
+            <div data-company-item-field="bio" class="space-y-5 text-charcoal/80 leading-relaxed">
                 <p>
-Travis brings extensive experience in custom home construction, multi-family developments, and large-scale renovations throughout the Okanagan.                </p>
+                    Travis brings extensive experience managing excavation crews and complex site logistics throughout the Okanagan.
+                </p>
                 <p>
-With a career rooted in framing and structural work, his deep understanding of building systems and engineering allows him to execute complex projects with precision, efficiency, and craftsmanship.                </p>
+                    With a deep understanding of grading, drainage, and rock work, he ensures every project is completed safely and efficiently.
+                </p>
             </div>
         </div>
 
@@ -244,16 +250,16 @@ With a career rooted in framing and structural work, his deep understanding of b
 
 <!-- CTA -->
 <section class="py-20 bg-forest text-white text-center px-6">
-    <h2 class="font-serif text-4xl mb-6">Start Your Project</h2>
-    <p class="text-white/70 mb-10">Let’s build something exceptional together.</p>
-    <a href="index.html#contact" class="border border-white px-10 py-4 uppercase tracking-widest hover:bg-white hover:text-forest transition">
+    <h2 data-company="cta.headline" class="font-serif text-4xl mb-6">Need a site prepared for your next build?</h2>
+    <p data-company="cta.text" class="text-white/70 mb-10">Need a site prepared for your next build?</p>
+    <a href="index.html#contact" data-company="cta.button_text" class="border border-white px-10 py-4 uppercase tracking-widest hover:bg-white hover:text-forest transition">
         Contact Us
     </a>
 </section>
 
 <!-- FOOTER -->
 <footer class="bg-charcoal text-white py-12 text-center">
-    <p class="text-white/50 text-sm">© 2026 Okanagan Construction</p>
+    <p data-company="footer.copyright" class="text-white/50 text-sm">© 2026 Okanagan Earthworks. All rights reserved.</p>
 </footer>
 
 <script>
@@ -302,7 +308,17 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.1 });
 
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+document.addEventListener('company:loaded', function () {
+    document.querySelectorAll('.team-photo').forEach(function (img) {
+        if (img.getAttribute('src')) {
+            img.classList.remove('hidden');
+        }
+    });
+});
 </script>
+
+<script src="assets/js/company-loader.js"></script>
 
 </body>
 </html>
